@@ -1,20 +1,21 @@
+arr=[]
 if __name__ == '__main__':
     N = int(input())
-    l=[]
     parts=input().split()
     command=parts[0]
+    for _ in range(N):
+        
     if command=="insert":
-        l.insert(int(parts[1]),int(parts[2]))
+        arr.insert(int(parts[1]),int(parts[2]))
     elif command=="print":
-        print(l)
+        print(arr)
     elif command=="remove":
-        l.remove(int(parts[1]))
+        arr.remove(int(parts[1]))
     elif command=="append":
-        l.append(int(parts[1]))
-    elif command=="sort":
-        l.sort()
+        arr.append(int(parts[1]))
     elif command=="pop":
-        l.pop()
+        arr.pop()
+    elif command=="sort":
+        arr.sort()
     elif command=="reverse":
-        l.reverse()
-    
+        arr.reverse()
